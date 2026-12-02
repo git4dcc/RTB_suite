@@ -20,11 +20,10 @@ Operating in a distributed IP network environment, this software generates real-
 
 <img src="supplemental/images/Overview.jpg">
 
-## Package versions
+## Package version
 ```
 Filename format: RtbSuite_YYYYMMDD.zip
 ```
-Note: I will manage a maximum of 12 package drops here in GitHub and remove the oldest one as soon as it is reached.
 
 <br>
 
