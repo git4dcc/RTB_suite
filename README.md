@@ -42,7 +42,7 @@ To deploy the suite, simply download and extract the [packages](x64) into your p
 | RtbGui | dll | --- | Graphical UI library |
 | RtbImp | dll | --- | Proxy implementation shared code |
 | RtbRpc | dll | --- | Distributed object behavior implementation (publish/subscriber) |
-| **FW** | subdir | --- | :file_folder: contains Cxx firmware (.hex) files. Will be installed automatically during startup. |
+| **FW** | subdir | --- | contains various firmware files. |
 
 <br>
 
